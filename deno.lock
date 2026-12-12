@@ -1,16 +1,16 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@handcraft/lib@^6.2.0": "6.2.0",
+    "jsr:@handcraft/lib@^6.2.1": "6.2.1",
     "jsr:@std/html@^1.0.7": "1.0.7",
     "npm:highlight.js@^11.12.0": "11.12.0",
-    "npm:marked-highlight@^2.2.4": "2.2.4_marked@18.3.0",
-    "npm:marked@^18.3.0": "18.3.0",
+    "npm:marked-highlight@^2.2.4": "2.2.4_marked@18.4.1",
+    "npm:marked@^18.4.1": "18.4.1",
     "npm:parse5@^8.1.1": "8.1.1"
   },
   "jsr": {
-    "@handcraft/lib@6.2.0": {
-      "integrity": "c70d5b95f0cc8cdd9f70c785d55ac8bb2cde6b0454fcc43483af78e25dea6101",
+    "@handcraft/lib@6.2.1": {
+      "integrity": "75ace31d3f7f70911ded6256a9bd6eb7b812c646099defaac0b63543b457f363",
       "dependencies": [
         "jsr:@std/html"
       ]
@@ -26,14 +26,14 @@
     "highlight.js@11.12.0": {
       "integrity": "sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg=="
     },
-    "marked-highlight@2.2.4_marked@18.3.0": {
+    "marked-highlight@2.2.4_marked@18.4.1": {
       "integrity": "sha512-PZxisNMJDduSjc0q6uvjsnqqHCXc9s0eyzxDO9sB1eNGJnd/H1/Fu+z6g/liC1dfJdFW4SftMwMlLvsBhUPrqQ==",
       "dependencies": [
         "marked"
       ]
     },
-    "marked@18.3.0": {
-      "integrity": "sha512-ed8zmPXlBb3UfGXN5iHMQyMhFpdqLgoV5umUXx/Q1R+FW3q8VpqpyoKUwlENL9appo2UMvNLURDVaT3AMOryGA==",
+    "marked@18.4.1": {
+      "integrity": "sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==",
       "bin": true
     },
     "parse5@8.1.1": {
@@ -45,10 +45,10 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@handcraft/lib@^6.2.0",
+      "jsr:@handcraft/lib@^6.2.1",
       "npm:highlight.js@^11.12.0",
       "npm:marked-highlight@^2.2.4",
-      "npm:marked@^18.3.0",
+      "npm:marked@^18.4.1",
       "npm:parse5@^8.1.1"
     ]
   }
